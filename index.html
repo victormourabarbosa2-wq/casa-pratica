@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Casa Prática: ideias de organização para uma rotina mais leve. Catálogo de demonstração.">
+  <meta name="theme-color" content="#16382f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Casa Prática | Mais praticidade para sua casa">
+  <meta property="og:description" content="Conheça nossa seleção de ideias para o dia a dia. Catálogo de demonstração.">
+  <meta name="twitter:card" content="summary">
+  <title>Casa Prática | Mais praticidade para sua casa</title>
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="demo">DEMONSTRAÇÃO: produtos e preços ilustrativos. Nenhum pedido será feito.</div>
+<header class="header"><div class="wrap bar">
+  <a class="brand" href="#inicio" data-brand>Casa Prática</a>
+  <nav aria-label="Navegação principal"><a href="#produtos">Produtos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+  <button id="open-cart" type="button">Sacola (<span id="count">0</span>)</button>
+</div></header>
+<main id="conteudo">
+  <section class="hero" id="inicio"><div class="wrap hero-grid"><div>
+    <p class="tag">PEQUENAS SOLUÇÕES, GRANDES DIFERENÇAS</p>
+    <h1 id="hero-title">Mais praticidade para a sua casa.</h1>
+    <p id="hero-text">Ideias para organizar, preparar e aproveitar melhor cada cantinho.</p>
+    <a class="button light" href="#produtos">Explorar produtos</a>
+  </div><div class="hero-art" aria-hidden="true">⌂</div></div></section>
+  <section class="wrap section" id="produtos">
+    <p class="tag dark">ESCOLHAS PARA O DIA A DIA</p><h2>Descubra a coleção</h2>
+    <p>Imagens e preços são exemplos, não ofertas reais.</p>
+    <div class="tools"><label>Buscar produtos <input id="search" type="search" placeholder="Nome ou categoria"></label>
+    <label>Categoria <select id="category"><option value="">Todas</option></select></label></div>
+    <p id="result" role="status"></p><div id="products" class="grid"></div>
+    <noscript>Ative o JavaScript para visualizar o catálogo de demonstração.</noscript>
+  </section>
+  <section class="wrap section" id="sobre"><div class="story"><p class="tag dark">NOSSA IDEIA</p><h2>Menos bagunça. Mais tempo para você.</h2><p id="about">A Casa Prática reúne ideias simples para facilitar a rotina. Esta é uma demonstração, não uma loja ativa.</p><a href="#produtos">Ver a seleção →</a></div></section>
+  <section class="wrap section" id="ajuda"><h2>Conheça a Clara</h2><p>Uma assistente simples com respostas programadas, sem inteligência artificial. Ela não recebe nem envia mensagens.</p>
+    <details><summary>Produtos e preços</summary><p>Os produtos e valores são exemplos. A disponibilidade e os detalhes ainda precisam ser confirmados.</p></details>
+    <details><summary>Entrega e pagamento</summary><p>Frete, prazos e meios de pagamento ainda não estão configurados. Não é possível comprar nesta demonstração.</p></details>
+    <details><summary>Trocas e devoluções</summary><p>Antes de vender, a loja deverá informar sua política e respeitar os direitos dos consumidores.</p></details>
+  </section>
+</main>
+<footer id="contato"><div class="wrap footer-grid"><div><strong data-brand>Casa Prática</strong><p>Boas ideias para o espaço onde a vida acontece.</p></div><div><strong>Contato</strong><p id="contact-note">Nenhum contato configurado.</p><div id="contacts"></div></div></div><div class="wrap footnote">Catálogo de demonstração. Não aceita pedidos ou pagamentos.</div></footer>
+<dialog id="cart" aria-labelledby="cart-title"><div class="dialog-head"><h2 id="cart-title">Sacola de demonstração</h2><button id="close-cart" type="button" aria-label="Fechar sacola">✕</button></div><div id="cart-items"></div><p><strong>Subtotal ilustrativo: <span id="total">R$ 0,00</span></strong></p><p class="notice">Frete, pagamento e pedidos não estão ativos. Sua sacola só existe enquanto esta página estiver aberta.</p><button id="continue" type="button">Continuar explorando</button></dialog>
+</body></html>
